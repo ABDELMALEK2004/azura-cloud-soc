@@ -1,0 +1,4 @@
+{"source":"aws.guardduty","account":"000000000000","region":"eu-north-1","detail-type":"GuardDuty Finding",
+ "detail":{"id":"test-recon","type":"Recon:IAMUser/MaliciousIPCaller","title":"[TEST] API recon depuis IP malveillante","severity":5.0,
+  "resource":{"resourceType":"AccessKey","accessKeyDetails":{"userName":"soclab-test-user"}},
+  "service":{"count":12,"action":{"awsApiCallAction":{"remoteIpDetails":{"ipAddressV4":"198.51.100.7"}}}}}}

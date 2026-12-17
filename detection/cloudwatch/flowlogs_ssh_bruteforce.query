@@ -1,0 +1,7 @@
+# Logs Insights — groupe /aws/vpc/soclab-flowlogs
+# Sources générant beaucoup de connexions SSH (port 22) par minute
+fields @timestamp, srcAddr, dstAddr, dstPort, action
+| filter dstPort = 22
+| stats count(*) as attempts by srcAddr, dstAddr, bin(1m)
+| filter attempts > 20
+| sort attempts desc

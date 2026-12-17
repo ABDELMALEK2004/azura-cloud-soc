@@ -1,0 +1,4 @@
+{"source":"aws.s3","account":"000000000000","region":"eu-north-1","detail-type":"AWS API Call via CloudTrail",
+ "detail":{"eventName":"PutBucketPolicy","eventID":"test-s3","awsRegion":"eu-north-1","sourceIPAddress":"198.51.100.8",
+  "userIdentity":{"arn":"arn:aws:iam::000000000000:user/test"},
+  "requestParameters":{"bucketName":"soclab-data-test","bucketPolicy":{"Statement":[{"Effect":"Allow","Principal":"*","Action":"s3:GetObject"}]}}}}

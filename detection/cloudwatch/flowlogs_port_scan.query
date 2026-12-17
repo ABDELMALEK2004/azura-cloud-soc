@@ -1,0 +1,5 @@
+# Logs Insights — scan de ports : une source touche beaucoup de ports distincts
+fields srcAddr, dstAddr, dstPort
+| stats count_distinct(dstPort) as ports by srcAddr, dstAddr, bin(5m)
+| filter ports > 25
+| sort ports desc

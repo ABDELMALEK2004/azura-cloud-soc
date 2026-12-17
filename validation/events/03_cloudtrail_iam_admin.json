@@ -1,0 +1,4 @@
+{"source":"aws.iam","account":"000000000000","region":"us-east-1","detail-type":"AWS API Call via CloudTrail",
+ "detail":{"eventName":"AttachUserPolicy","eventID":"test-iam","awsRegion":"us-east-1","sourceIPAddress":"198.51.100.9",
+  "userIdentity":{"arn":"arn:aws:iam::000000000000:user/test"},
+  "requestParameters":{"userName":"test","policyArn":"arn:aws:iam::aws:policy/AdministratorAccess"}}}

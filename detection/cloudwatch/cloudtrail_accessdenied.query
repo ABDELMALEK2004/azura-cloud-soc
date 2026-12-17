@@ -1,0 +1,6 @@
+# Logs Insights — groupe /aws/cloudtrail/soclab
+fields @timestamp, userIdentity.arn, eventName, errorCode, sourceIPAddress
+| filter errorCode like /AccessDenied|UnauthorizedOperation/
+| stats count(*) as denied by userIdentity.arn, sourceIPAddress, bin(10m)
+| filter denied > 10
+| sort denied desc
