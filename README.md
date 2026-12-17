@@ -4,7 +4,7 @@ Projet de stage — **Azura Groupe, Agadir** · Abdelmalek ELMANSOURI · ENSIASD
 
 Lab SOC entièrement en Infrastructure-as-Code : collecte (CloudTrail, VPC Flow Logs), détection (GuardDuty, Security Hub, règles EventBridge et alarmes CIS), alerte enrichie MITRE ATT&CK (Lambda → SNS) et hunting (Athena, Logs Insights).
 
-![CI](https://github.com/<votre-user>/azura-cloud-soc/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/ABDELMALEK2004/azura-cloud-soc/actions/workflows/ci.yml/badge.svg)
 
 ## Architecture
 Voir [docs/architecture.md](docs/architecture.md) (diagramme Mermaid rendu par GitHub).
